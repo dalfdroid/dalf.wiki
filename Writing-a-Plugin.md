@@ -16,7 +16,6 @@ At a high-level, writing a plugin involves the following steps:
 
 Take a look at the [GeoIndPlugin](https://github.com/dalfdroid/plugin_geoind) repository to look at an example of a plugin. It may be easier to follow this plugin while consulting the [Permissions Plugin API](https://github.com/dalfdroid/dalf/wiki/Permissions-Plugin-API) page
 
-- The manifest file is located [here]
-(https://github.com/dalfdroid/plugin_geoind/blob/master/app/src/main/assets/PermissionsPlugin.json).
+- The manifest file is located [here](https://github.com/dalfdroid/plugin_geoind/blob/master/app/src/main/assets/PermissionsPlugin.json).
 - The libraries that the plugin depends on are located [here](https://github.com/dalfdroid/plugin_geoind/tree/master/app/libs).
 - The code in the plugin that interposes and modifies location data may be viewed [here](https://github.com/dalfdroid/plugin_geoind/blob/master/app/src/main/java/blind/al/geoindplugin/PluginLocationInterposer.java).
