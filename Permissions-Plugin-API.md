@@ -4,9 +4,11 @@ The plugin API is defined by a main service class and data interposers. It may b
 
 When developing a plugin using Android Studio, you need the API libraries. If you have cloned the [frameworks/base](https://github.com/dalfdroid/platform_frameworks_base) repository, you may build it as follows:
 
+```
 $ cd frameworks/base
 $ cd packages/PermissionsPluginHelper
 $ gradle -b libraries.gradle buildAllLibraries
+```
 
 If the build was successful, you should see the output `.jar` files in `build/libs`.
 
